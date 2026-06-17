@@ -1,0 +1,8 @@
+.admin-stat {
+    border-left: 4px solid #1570ef;
+}
+
+.danger-text {
+    color: #d92d20;
+    font-weight: 700;
+}

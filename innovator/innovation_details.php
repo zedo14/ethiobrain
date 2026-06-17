@@ -1,0 +1,3 @@
+<?php $pageTitle = 'Innovation Details'; include __DIR__ . '/../includes/header.php'; require_login(); $stmt = $pdo->prepare('SELECT innovations.*, users.name AS owner FROM innovations JOIN users ON users.id = innovations.user_id WHERE innovations.id = ?'); $stmt->execute([(int)($_GET['id'] ?? 0)]); $row = $stmt->fetch(); ?>
+<section class="card"><?php if ($row): ?><h1><?= e($row['title']) ?></h1><p class="muted"><?= e($row['owner']) ?> · <?= e($row['category']) ?> · <?= e($row['status']) ?></p><p><?= e($row['description']) ?></p><?php else: ?><h1>Not found</h1><?php endif; ?></section>
+<?php include __DIR__ . '/../includes/footer.php'; ?>

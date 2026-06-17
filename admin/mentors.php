@@ -1,0 +1,2 @@
+<?php $pageTitle = 'Mentors'; include __DIR__ . '/../includes/header.php'; require_role(['admin']); $rows = $pdo->query("SELECT * FROM users WHERE role = 'mentor' ORDER BY created_at DESC")->fetchAll(); ?>
+<div class="layout"><?php include __DIR__ . '/../includes/sidebar.php'; ?><section><h1>Mentors</h1><?php include __DIR__ . '/users_table.php'; ?></section></div><?php include __DIR__ . '/../includes/footer.php'; ?>

@@ -1,0 +1,22 @@
+<?php
+return [
+    'home' => 'መነሻ',
+    'login' => 'ግባ',
+    'register' => 'ተመዝገብ',
+    'dashboard' => 'ዳሽቦርድ',
+    'profile' => 'መገለጫ',
+    'logout' => 'ውጣ',
+    'welcome' => 'ወደ EthioBrain እንኳን በደህና መጡ',
+    'tagline' => 'ለፈጠራ፣ ለስታርታፕ፣ ለምርምር፣ ለምክርና ለኢንቨስትመንት የተዘጋጀ ብሔራዊ መድረክ።',
+    'email' => 'ኢሜይል',
+    'password' => 'የይለፍ ቃል',
+    'name' => 'ሙሉ ስም',
+    'role' => 'ሚና',
+    'submit' => 'ላክ',
+    'innovation' => 'ፈጠራ',
+    'startup' => 'ስታርታፕ',
+    'research' => 'ምርምር',
+    'mentor' => 'መካሪ',
+    'investor' => 'ኢንቨስተር',
+    'admin' => 'አስተዳዳሪ',
+];

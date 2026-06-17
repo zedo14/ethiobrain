@@ -1,0 +1,22 @@
+<?php
+return [
+    'home' => 'Home',
+    'login' => 'Login',
+    'register' => 'Register',
+    'dashboard' => 'Dashboard',
+    'profile' => 'Profile',
+    'logout' => 'Logout',
+    'welcome' => 'Welcome to EthioBrain',
+    'tagline' => 'A national platform for innovation, startups, research, mentorship, and investment.',
+    'email' => 'Email',
+    'password' => 'Password',
+    'name' => 'Full name',
+    'role' => 'Role',
+    'submit' => 'Submit',
+    'innovation' => 'Innovation',
+    'startup' => 'Startup',
+    'research' => 'Research',
+    'mentor' => 'Mentor',
+    'investor' => 'Investor',
+    'admin' => 'Admin',
+];

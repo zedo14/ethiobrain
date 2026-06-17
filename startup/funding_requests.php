@@ -1,0 +1,3 @@
+<?php $pageTitle = 'Funding Requests'; include __DIR__ . '/../includes/header.php'; require_role(['startup']); $rows = $pdo->query('SELECT investments.*, startups.name FROM investments JOIN startups ON startups.id = investments.startup_id ORDER BY investments.created_at DESC')->fetchAll(); ?>
+<div class="layout"><?php include __DIR__ . '/../includes/sidebar.php'; ?><section><h1>Funding Requests</h1><table><tr><th>Startup</th><th>Amount</th><th>Status</th></tr><?php foreach ($rows as $row): ?><tr><td><?= e($row['name']) ?></td><td><?= e($row['amount']) ?></td><td><?= e($row['status']) ?></td></tr><?php endforeach; ?></table></section></div>
+<?php include __DIR__ . '/../includes/footer.php'; ?>

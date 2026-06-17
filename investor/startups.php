@@ -1,0 +1,3 @@
+<?php $pageTitle = 'Startups'; include __DIR__ . '/../includes/header.php'; require_role(['investor']); $rows = $pdo->query('SELECT startups.*, users.name AS founder FROM startups JOIN users ON users.id = startups.user_id ORDER BY startups.created_at DESC')->fetchAll(); ?>
+<div class="layout"><?php include __DIR__ . '/../includes/sidebar.php'; ?><section><h1>Startups</h1><div class="grid"><?php foreach ($rows as $row): ?><article class="card"><h3><?= e($row['name']) ?></h3><p class="muted"><?= e($row['sector']) ?> · <?= e($row['stage']) ?></p><p><?= e($row['pitch']) ?></p><strong>Funding: ETB <?= e($row['funding_needed']) ?></strong></article><?php endforeach; ?></div></section></div>
+<?php include __DIR__ . '/../includes/footer.php'; ?>

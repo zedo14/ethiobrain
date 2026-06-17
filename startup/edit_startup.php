@@ -1,0 +1,1 @@
+<?php $pageTitle = 'Edit Startup'; include __DIR__ . '/../includes/header.php'; require_role(['startup']); echo '<div class="card"><h1>Edit Startup</h1><p class="muted">Startup editing can be connected from dashboard records.</p></div>'; include __DIR__ . '/../includes/footer.php'; ?>

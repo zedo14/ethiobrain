@@ -1,0 +1,3 @@
+<?php $pageTitle = 'Research Repository'; include __DIR__ . '/../includes/header.php'; $rows = $pdo->query('SELECT research_papers.*, users.name AS author FROM research_papers JOIN users ON users.id = research_papers.user_id ORDER BY research_papers.created_at DESC')->fetchAll(); ?>
+<section><h1>Research Repository</h1><div class="grid"><?php foreach ($rows as $row): ?><article class="card"><h3><?= e($row['title']) ?></h3><p class="muted"><?= e($row['author']) ?> · <?= e($row['category']) ?></p><p><?= e($row['abstract']) ?></p><a class="btn small secondary" href="<?= BASE_URL ?>/research/details.php?id=<?= (int)$row['id'] ?>">Read</a></article><?php endforeach; ?></div></section>
+<?php include __DIR__ . '/../includes/footer.php'; ?>

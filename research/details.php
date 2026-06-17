@@ -1,0 +1,3 @@
+<?php $pageTitle = 'Research Details'; include __DIR__ . '/../includes/header.php'; $stmt = $pdo->prepare('SELECT research_papers.*, users.name AS author FROM research_papers JOIN users ON users.id = research_papers.user_id WHERE research_papers.id = ?'); $stmt->execute([(int)($_GET['id'] ?? 0)]); $row = $stmt->fetch(); ?>
+<section class="card"><?php if ($row): ?><h1><?= e($row['title']) ?></h1><p class="muted"><?= e($row['author']) ?> · <?= e($row['category']) ?></p><p><?= e($row['abstract']) ?></p><?php else: ?><h1>Research not found</h1><?php endif; ?></section>
+<?php include __DIR__ . '/../includes/footer.php'; ?>

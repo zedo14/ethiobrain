@@ -1,0 +1,3 @@
+<?php $pageTitle = 'Mentor Requests'; include __DIR__ . '/../includes/header.php'; require_role(['mentor']); $rows = $pdo->query('SELECT mentor_requests.*, users.name FROM mentor_requests JOIN users ON users.id = mentor_requests.user_id ORDER BY mentor_requests.created_at DESC')->fetchAll(); ?>
+<div class="layout"><?php include __DIR__ . '/../includes/sidebar.php'; ?><section><h1>Requests</h1><table><tr><th>User</th><th>Message</th><th>Status</th></tr><?php foreach ($rows as $row): ?><tr><td><?= e($row['name']) ?></td><td><?= e($row['message']) ?></td><td><?= e($row['status']) ?></td></tr><?php endforeach; ?></table></section></div>
+<?php include __DIR__ . '/../includes/footer.php'; ?>

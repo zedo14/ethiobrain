@@ -1,0 +1,1 @@
+<?php $pageTitle = 'Edit Innovation'; include __DIR__ . '/../includes/header.php'; require_role(['innovator']); echo '<div class="card"><h1>Edit Innovation</h1><p class="muted">Use My Projects to review submitted innovations. Editing workflow can be extended from here.</p></div>'; include __DIR__ . '/../includes/footer.php'; ?>
